@@ -1,0 +1,13 @@
+{
+  "name": "modeling-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/albert-sans": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
